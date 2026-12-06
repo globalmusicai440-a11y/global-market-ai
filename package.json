@@ -1,0 +1,9 @@
+{
+  "name": "global-market-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"dev":"next dev -H 0.0.0.0","build":"next build","start":"next start -H 0.0.0.0","lint":"tsc --noEmit","typecheck":"tsc --noEmit","smoke":"node scripts/smoke-check.mjs"},
+  "dependencies": {"bcryptjs":"^2.4.3","jose":"^5.9.6","next":"^16.0.0","pg":"^8.13.1","react":"^19.2.0","react-dom":"^19.2.0"},
+  "devDependencies": {"@types/bcryptjs":"^2.4.6","@types/node":"^22.10.5","@types/pg":"^8.11.10","@types/react":"^19.0.3","@types/react-dom":"^19.0.2","typescript":"^5.9.3"},
+  "engines":{"node":">=20.9.0"}
+}
